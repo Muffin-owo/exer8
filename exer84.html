@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>UPPER/LOWER/TITLE-CASE PROBLEM</title>
+		<style>
+			form{width:450px;border:solid 4px purple;}
+			label{float:left;width:200px;}
+			br{clear:both;}
+			div{width:100%;text-align:center;background:purple;color:white}
+			#center{text-align:center;background:white;}
+			#error{width:100%;text-align:center;background:red}
+		</style>
+
+        <script>
+            function UpperCase(){
+                let firstName = fName.value;
+                let lastName = lName.value;
+                uName.value = (firstName + " " + lastName).toUpperCase();
+            }
+
+            function LowerCase(){
+                let firstName = fName.value;
+                let lastName = lName.value;
+                lowerName.value = (firstName + " " + lastName).toLowerCase();
+            }
+
+            function TitleCase(){
+                let firstName = fName.value;
+                let lastName = lName.value;
+                titleName.value = (firstName + " " + lastName).toLowerCase().split(' ').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+            }
+
+            function allCases(){
+                UpperCase();
+                LowerCase();
+                TitleCase();
+            }
+
+            function clearFields(){
+                fName.value = "";
+                lName.value = "";
+                uName.value = "";
+                lowerName.value = "";
+                titleName.value = "";
+            }
+
+        </script>
+
+
+
+
+
+
+
+
+	</head>
+	<body>
+		<form>
+			<div>UPPER/LOWER-CASE PROBLEM</div>
+			<div id="error">INVALID INPUT</div>
+			<label>Enter First Name:</label><input type = 'text' ID="fName" /><br>
+			<label>Enter Last Name: </label><input type = 'text' ID="lName" /><br>
+			<label>Uppercase Full Name: </label><input type = 'text' ID="uName" /><br>
+			<label>Lowercase Full Name: </label><input type = 'text' ID="lowerName" /><br>
+            <label>TitleCase Full Name: </label><input type = 'text' ID="titleName" /><br>
+			<div id="center">
+					<input type = 'button' value = 'Uppercase' onclick="UpperCase()"/>
+					<input type = 'button' value = 'Lowercase' onclick="LowerCase()"/>
+					<input type = 'button' value = 'TitleCase' onclick="TitleCase()"/>
+					<input type = 'button' value = 'All-Three' onclick="allCases()"/>
+					<input type = 'button' value = 'Clear' onclick="clearFields()" />
+			</div>
+		</form>
+	</body>
+</html>
