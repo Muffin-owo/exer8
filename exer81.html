@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>SUM PROBLEM</title>
+		<style>
+			label{float:left;width:100px;}
+			br{clear:both;}
+		</style>
+
+        <script>
+            function calcSum(){
+                let number1 = Number(x.value);
+                let number2 = Number(y.value);
+                let sum = number1 + number2;
+                z.value = sum;
+            }
+
+            function clear(){
+                x.value = "";
+                y.value = "";
+                z.value = "";
+            }
+
+        </script>
+
+	</head>
+	<body>
+		<form>
+			<div>SUM PROBLEM</div>
+			    <label>Number1:</label>
+                <input type = 'text' ID = "x" placeholder = "Enter number 1"/>
+                <br>
+                <label>Number2:</label>
+                <input type = 'text' ID = "y" placeholder = "Enter number 2"/>
+                <br>
+			    <label>Answer:</label>
+                <input type = 'text' ID = "z" />
+                <br>
+			    <input type = 'button' value = 'Sum' onclick="calcSum()"/>
+			    <input type = 'reset' value = 'Clear' onclick="clear()"/>
+		</form>
+	</body>
+</html>

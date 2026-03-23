@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>SUM/DIFFERENCE PROBLEM2</title>
+		<style>
+			label{float:left;width:100px;}
+			br{clear:both;}
+		</style>
+
+           <script>
+            function calcSum(){
+                let number1 = Number(x.value);
+                let number2 = Number(y.value);
+                let sum = number1 + number2;
+                w.value = sum;
+            }
+             
+            function calcDifference(){
+                let number1 = Number(x.value);
+                let number2 = Number(y.value);
+                let difference = number1 - number2;
+                z.value = difference;
+            }
+
+            function clear(){
+                x.value = "";
+                y.value = "";
+                w.value = "";
+                z.value = "";
+            }
+
+        </script>
+
+
+
+	</head>
+	<body>
+		<form>
+			<div>SUM/DIFFERENCE PROBLEM2</div>
+			<label>Number1:</label><input type = 'text' ID="x" placeholder = "Enter number 1"/><br>
+			<label>Number2:</label><input type = 'text' ID="y" placeholder = "Enter number 2"/><br>
+			<label>Sum:</label><input type = 'text' ID="w" placeholder = "Sum"/><br>
+			<label>Difference:</label><input type = 'text' ID="z" placeholder = "Difference"/><br>
+			<input type = 'button' value = 'Sum' onclick="calcSum()"/>
+            <input type = 'button' value = 'Difference' onclick="calcDifference()"/>
+            <input type = 'button' value = 'Sum And Difference' onclick="calcSum(); calcDifference()"/>
+			<input type = 'reset' value = 'Clear' onclick="clear()" />
+		</form>
+	</body>
+</html>
